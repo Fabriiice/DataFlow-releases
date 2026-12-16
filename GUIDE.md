@@ -1,6 +1,6 @@
 # DataFlow : guide d'utilisation
 
-Pour la version 1.0.6, sur Windows 10 et 11
+Pour la version 1.1.2, sur Windows 10 et 11
 
 DataFlow rassemble dans une seule fenêtre les sites, la presse, les publications officielles et les newsletters que vous suivez. Vous choisissez les sources, et les articles s'affichent du plus récent au plus ancien.
 
@@ -16,6 +16,7 @@ DataFlow rassemble dans une seule fenêtre les sites, la presse, les publication
 - [Mettre à jour et entretenir DataFlow](#mettre-à-jour-et-entretenir-dataflow)
 - [Vos données](#vos-données)
 - [Résoudre les problèmes fréquents](#résoudre-les-problèmes-fréquents)
+- [Donner votre avis](#donner-votre-avis)
 
 ## Démarrer en 5 minutes
 
@@ -48,11 +49,12 @@ Le bouton **Actualiser** relit toutes vos sources. DataFlow le fait aussi tout s
 
 - **Thème :** le bouton à côté d'**Actualiser** passe du thème de Windows au thème clair, puis au thème sombre.
 - **Taille du texte :** **A-**, **100%** et **A+** règlent toute l'application. Les boutons **A-** et **A+** au-dessus d'un article ne règlent que son texte.
+- **Langue :** le menu 🌐, en bas de la colonne de gauche, propose 24 langues. Par défaut, DataFlow suit la langue de Windows. Les articles et les noms de sources restent dans leur langue d'origine.
 - **Largeur des colonnes :** faites glisser la séparation entre deux colonnes. Un double-clic, ou le bouton **⇔**, rétablit la largeur d'origine.
 
 ## Ajouter et gérer vos sources
 
-Tout se passe dans **Sources & Paramètres**, en bas de la colonne de gauche.
+Tout se passe dans **Sources et paramètres**, en bas de la colonne de gauche.
 
 ### Installer un profil prêt à l'emploi
 
@@ -83,7 +85,7 @@ Le champ **Mots-clés obligatoires** ne garde que les articles qui contiennent a
 
 ### Modifier ou supprimer une source
 
-L'onglet **Mes sources & Partage** liste vos sources et leur état. Laissez la souris sur **Erreur** pour en voir la raison. **Éditer** change le nom, le dossier ou les mots-clés.
+L'onglet **Mes sources et partage** liste vos sources et leur état. Laissez la souris sur **Erreur** pour en voir la raison. **Modifier** change le nom, le dossier ou les mots-clés.
 
 **Attention :** **Supprimer** retire aussitôt la source et tous ses articles, y compris vos favoris et vos notes.
 
@@ -100,7 +102,7 @@ Ouvrir un article le marque comme lu. Au-dessus du texte, vous voyez sa source e
 - **Ouvrir l'original** affiche la page du site. C'est utile quand DataFlow n'a reçu qu'un extrait.
 - **Marquer non lu** remet l'article dans **Non lus**.
 - **Favori** garde l'article dans la vue **Favoris**. Le nettoyage automatique n'y touche pas.
-- **Note personnelle**, sous l'article, enregistre votre analyse. Cliquez sur **Enregistrer la note**. Vos notes apparaissent dans la recherche et dans les briefings.
+- **Note personnelle**, sous l'article, enregistre votre analyse. Cliquez sur **Enregistrer**. Vos notes apparaissent dans la recherche et dans les briefings.
 - **Corbeille** retire l'article de vos vues.
 
 ### Rechercher
@@ -155,7 +157,7 @@ Le bouton **Créer maintenant** prépare tout de suite un briefing des dernière
 
 ## Recevoir vos newsletters et lire vos abonnements
 
-Ces deux réglages sont facultatifs. Ils se trouvent dans l'onglet **Newsletters & Abonnements**.
+Ces deux réglages sont facultatifs. Ils se trouvent dans l'onglet **Newsletters et abonnements**.
 
 ### Newsletters
 
@@ -184,11 +186,11 @@ Le partage envoie votre liste de sources, avec leurs dossiers et leurs mots-clé
 
 ### Envoyer vos sources
 
-1. Ouvrez l'onglet **Mes sources & Partage**.
+1. Ouvrez l'onglet **Mes sources et partage**.
 2. Cochez les sources à envoyer.
 3. Cliquez sur **Copier le code de partage**, ou sur **Télécharger (.json)** pour obtenir un fichier.
 
-La case **Inclure ma configuration IMAP** ajoute votre adresse mail et votre serveur, sans le mot de passe. Laissez-la décochée si vous partagez avec quelqu'un d'autre.
+La case **Inclure ma boîte mail (sans mot de passe)** ajoute votre adresse mail et votre serveur, sans le mot de passe. Laissez-la décochée si vous partagez avec quelqu'un d'autre.
 
 ### Recevoir des sources
 
@@ -210,7 +212,7 @@ DataFlow cherche une nouvelle version à chaque ouverture. S'il en trouve une, u
 
 ### Nettoyage automatique
 
-Par défaut, DataFlow garde tous vos articles. Dans l'onglet **Entretien & Historique**, vous pouvez supprimer les articles lus reçus il y a plus de 15, 30 ou 90 jours. Les articles non lus, les favoris et les articles avec une note sont toujours gardés. Le premier nettoyage a lieu dès que vous cliquez sur **Appliquer**.
+Par défaut, DataFlow garde tous vos articles. Dans l'onglet **Entretien et historique**, vous pouvez supprimer les articles lus reçus il y a plus de 15, 30 ou 90 jours. Les articles non lus, les favoris et les articles avec une note sont toujours gardés. Le premier nettoyage a lieu dès que vous cliquez sur **Appliquer**.
 
 ### Passerelle pour les comptes X
 
@@ -218,23 +220,33 @@ Ce réglage s'adresse aux utilisateurs avancés qui ont leur propre serveur Nitt
 
 ## Vos données
 
-Vos articles, vos notes et vos réglages restent sur votre ordinateur. DataFlow n'a ni compte ni serveur qui les recevrait.
+Vos articles, vos notes et vos réglages restent sur votre ordinateur. DataFlow n'a ni compte, ni publicité, ni mesure d'audience, et son auteur ne reçoit aucune donnée sur vous ou vos lectures.
 
 - **Emplacement :** tout est dans `%LOCALAPPDATA%\AgregateurVeille`, y compris les PDF et les briefings.
 - **Mots de passe et cookies :** ils sont enregistrés dans le coffre de Windows (Gestionnaire d'identification).
 - **Connexions à Internet :** DataFlow contacte les sites que vous suivez, votre boîte mail si vous l'avez configurée, et GitHub pour les mises à jour et la liste des passerelles X. Si vous suivez des comptes X, ces passerelles voient quels comptes sont demandés.
-- **Désinstallation :** vos données restent sur l'ordinateur. Pour les effacer aussi, supprimez le dossier ci-dessus. Avant de désinstaller, retirez vos cookies dans l'onglet **Newsletters & Abonnements**. Le mot de passe de la boîte mail se supprime dans le Gestionnaire d'identification de Windows, à l'entrée `AgregateurVeille_IMAP`.
+- **Désinstallation :** vos données restent sur l'ordinateur. Pour les effacer aussi, supprimez le dossier ci-dessus. Avant de désinstaller, retirez vos cookies dans l'onglet **Newsletters et abonnements**. Le mot de passe de la boîte mail se supprime dans le Gestionnaire d'identification de Windows, à l'entrée `AgregateurVeille_IMAP`.
 
 ## Résoudre les problèmes fréquents
 
 | Problème | Que faire |
 | --- | --- |
-| Une source affiche 0 article | Attendez la fin de l'actualisation, puis vérifiez ses mots-clés : ils écartent peut-être tout. Regardez aussi son état dans **Mes sources & Partage**. |
+| Une source affiche 0 article | Attendez la fin de l'actualisation, puis vérifiez ses mots-clés : ils écartent peut-être tout. Regardez aussi son état dans **Mes sources et partage**. |
 | Une source est en erreur | Laissez la souris sur **Erreur** pour lire la raison. Le site est souvent indisponible pour un moment : DataFlow réessaie à chaque actualisation. Si l'erreur dure, ajoutez la source avec sa nouvelle adresse, puis supprimez l'ancienne. Ses articles, favoris et notes seront effacés. |
-| « Aucun flux RSS/Atom valide détecté » | Le site ne propose pas de flux à cette adresse. Cherchez un lien « RSS » sur le site et collez-le. |
+| « Aucun flux RSS valide à cette adresse » | Le site ne propose pas de flux à cette adresse. Cherchez un lien « RSS » sur le site et collez-le. |
 | « Le site bloque ou refuse la connexion » | Vérifiez l'adresse et votre connexion. Certains sites refusent la lecture automatique, et DataFlow ne peut pas les lire. |
 | L'article est incomplet | Le site ne donne qu'un extrait, ou l'article est réservé aux abonnés. Cliquez sur **Ouvrir l'original**. |
 | Un compte X ne se met plus à jour | Les passerelles publiques sont parfois en panne. Réessayez plus tard. |
-| Les newsletters n'arrivent pas | L'onglet **Newsletters & Abonnements** affiche la dernière erreur. Vérifiez le mot de passe d'application et que les messages sont bien non lus dans votre boîte. |
+| Les newsletters n'arrivent pas | L'onglet **Newsletters et abonnements** affiche la dernière erreur. Vérifiez le mot de passe d'application et que les messages sont bien non lus dans votre boîte. |
 | Le briefing programmé n'est pas arrivé | L'application était fermée à l'heure prévue. Ouvrez-la : il se crée au lancement. |
 | La mise à jour échoue | Téléchargez la [dernière version](https://github.com/Fabriiice/DataFlow-releases/releases/latest) et installez-la par-dessus l'ancienne. Vos données sont conservées. |
+
+## Donner votre avis
+
+Un bug, une idée, une remarque ? Cliquez sur **Donner mon avis**, en bas de la colonne de gauche.
+
+1. Choisissez le type de message et écrivez votre texte.
+2. Cliquez sur **Continuer sur GitHub**. Votre navigateur s'ouvre avec le message déjà rempli.
+3. Connectez-vous avec un compte GitHub gratuit, relisez, puis validez.
+
+Le message est public : n'y mettez rien de personnel. DataFlow y ajoute sa version, celle de Windows et la langue choisie, pour aider à comprendre le problème.
